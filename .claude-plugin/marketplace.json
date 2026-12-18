@@ -1,0 +1,5 @@
+{
+  "name": "claude-code-moria-mod",
+  "owner": { "name": "Michael Susha aka Pirog" },
+  "plugins": [{ "name": "moria-gloom", "source": "./" }]
+}
