@@ -2,6 +2,10 @@
 
 A look for the Claude desktop app (Code tab): the gloom of a deep dwarven hall, drawn as dense directional ASCII, with gold accents.
 
+![The backdrop: a cavern hall in ASCII strokes, gold runes on the pillars, a wizard and four small travellers on a far bridge](docs/screenshot.png)
+
+The backdrop at the start of the walk. In the app it sits behind the chat under a dark veil, and it moves: the company crosses the bridge, the runes and the embers pulse.
+
 - **Theme.** Near-black blue stone surfaces, warm parchment text, a gold accent. Dark mode only.
 - **Backdrop.** A cavern hall built from strokes on a tight character grid: edges follow their direction (`| - / \ [ ]`), flat stone is dithered density ramps, the bridge and arches are brickwork. An ember glow rises from the abyss below.
 - **Runes.** Gold runes in carved niches on the pillars, slowly brightening and fading. The glyphs are the mod's own.
